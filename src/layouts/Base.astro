@@ -26,7 +26,8 @@ const t = strings[lang];
 const title = Astro.props.title ?? t.meta.title;
 const description = Astro.props.description ?? t.meta.description;
 
-const abs = (p: string) => new URL(url(p), Astro.site).href;
+// Absolute URLs always point at the main domain, without the Pages base.
+const abs = (p: string) => new URL(p.replace(/^\/+/, ""), Astro.site).href;
 const canonical = abs(path);
 const enHref = abs(lang === "en" ? path : altPath);
 const esHref = abs(lang === "es" ? path : altPath);

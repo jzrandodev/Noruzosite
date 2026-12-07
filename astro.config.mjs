@@ -2,18 +2,21 @@
 import { defineConfig } from "astro/config";
 import sitemap from "@astrojs/sitemap";
 
-// site/base are set for GitHub Pages project hosting.
-// When pushing to github.com/<user>/<repo>, set base to "/<repo>" — or remove
-// both once a custom domain is attached.
+// The main site is noruzostudio.com on Vercel. A copy also builds to GitHub
+// Pages under /Noruzosite; its canonical links point back to the main domain.
+const onGitHubPages = process.env.GITHUB_ACTIONS === "true";
+
 export default defineConfig({
-  site: "https://jzrandodev.github.io",
-  base: "/Noruzosite",
-  integrations: [
-    sitemap({
-      // Keep the private studio and the dynamic blog template out of the sitemap.
-      filter: (page) => !/\/(studio|blog\/post)\/?$/.test(page),
-    }),
-  ],
+  site: "https://noruzostudio.com",
+  base: onGitHubPages ? "/Noruzosite" : "/",
+  integrations: onGitHubPages
+    ? []
+    : [
+        sitemap({
+          // Keep the private studio and the dynamic blog template out of the sitemap.
+          filter: (page) => !/\/(studio|blog\/post)\/?$/.test(page),
+        }),
+      ],
   vite: {
     assetsInclude: ["**/*.frag", "**/*.vert"],
   },

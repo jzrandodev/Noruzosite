@@ -9,6 +9,8 @@
 import { createClient } from "jsr:@supabase/supabase-js@2";
 
 const ALLOWED_ORIGINS = new Set([
+  "https://noruzostudio.com",
+  "https://www.noruzostudio.com",
   "https://jzrandodev.github.io",
   "http://localhost:4321",
   "http://localhost:4322",
@@ -16,7 +18,7 @@ const ALLOWED_ORIGINS = new Set([
 
 function corsHeaders(origin: string | null): HeadersInit {
   return {
-    "Access-Control-Allow-Origin": origin && ALLOWED_ORIGINS.has(origin) ? origin : "https://jzrandodev.github.io",
+    "Access-Control-Allow-Origin": origin && ALLOWED_ORIGINS.has(origin) ? origin : "https://noruzostudio.com",
     "Access-Control-Allow-Headers": "authorization, content-type",
     "Access-Control-Allow-Methods": "POST, OPTIONS",
   };
