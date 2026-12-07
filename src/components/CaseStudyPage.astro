@@ -82,7 +82,7 @@ const dl = {
         {d.concept && <p class="cs__disclaimer">{t.disclaimer}</p>}
         {!d.concept && d.status === "in-progress" && <p class="cs__disclaimer">{t.inProgressNote}</p>}
         <div class="cs__list">
-          <h2 class="t-label">{t.deliverables}</h2>
+          <h2 class="t-label">{d.concept ? t.deliverables : t.deliverablesClient}</h2>
           <ul role="list">
             {d.deliverables.map((x) => <li>{x}</li>)}
           </ul>
