@@ -3,7 +3,7 @@
 import { url } from "../../i18n/strings";
 interface Props {
   clinic: string;
-  back: string; // case study path (no base), e.g. "work/ceibo-dental/"
+  back: string; // path (no base); "" goes to the home page
 }
 const { clinic, back } = Astro.props;
 ---
@@ -14,7 +14,7 @@ const { clinic, back } = Astro.props;
     <span class="demo-banner__sep" aria-hidden="true">·</span>
     <span data-i18n="demo.fictional" data-clinic={clinic}>{clinic} is an example practice</span>
   </span>
-  <a href={url(back)} data-i18n="demo.back">See the example →</a>
+  <a href={url(back)} data-i18n="demo.back">Go to Noruzo →</a>
 </div>
 
 <style>

@@ -4,7 +4,7 @@
 import type { Lang } from "../i18n/strings";
 
 interface Props {
-  kind: "website" | "system";
+  kind: "website" | "system" | "client";
   lang: Lang;
 }
 const { kind, lang } = Astro.props;

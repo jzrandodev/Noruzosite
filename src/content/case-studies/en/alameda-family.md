@@ -1,7 +1,7 @@
 ---
 lang: en
 key: alameda-family
-order: 2
+order: 1
 kind: system
 title: A reminder system that cuts no-shows without adding calls
 clinic: Alameda Family Health

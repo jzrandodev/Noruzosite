@@ -10,7 +10,9 @@ const caseStudies = defineCollection({
     key: z.string(), // shared across languages; not "slug", which the loader treats as the entry id
     order: z.number(),
     concept: z.boolean().default(true),
-    kind: z.enum(["website", "system"]),
+    kind: z.enum(["website", "system", "client"]),
+    // Real client work: "in-progress" until there are results to report.
+    status: z.enum(["in-progress", "done"]).optional(),
     title: z.string(),
     clinic: z.string(),
     place: z.string(),

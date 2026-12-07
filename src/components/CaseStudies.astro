@@ -22,11 +22,11 @@ const cases = (await getCollection("case-studies", (c) => c.data.lang === lang))
       cases.map((c, i) => (
         <a class="case" href={caseUrl(lang, c.data.key)} data-reveal data-hover>
           <div class={`case__visual case__visual--${i % 2}`}>
-            <CaseVisual kind={c.data.kind} variant="card" />
+            <CaseVisual kind={c.data.kind} name={c.data.clinic} place={c.data.place} variant="card" />
           </div>
           <div class="case__body">
             <div class="case__meta">
-              {c.data.concept && <span class="case__badge t-label">{t.conceptBadge}</span>}
+              {c.data.concept ? <span class="case__badge t-label">{t.conceptBadge}</span> : c.data.status === "in-progress" && <span class="case__badge t-label">{t.inProgressBadge}</span>}
               <span class="case__client t-label">
                 {c.data.clinic} · {c.data.place}
               </span>

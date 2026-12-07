@@ -1,7 +1,7 @@
 ---
 lang: es
 key: alameda-family
-order: 2
+order: 1
 kind: system
 title: Un sistema de recordatorios que baja las ausencias sin sumar llamadas
 clinic: Alameda Family Health
