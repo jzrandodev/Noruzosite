@@ -5,44 +5,50 @@ order: 0
 concept: false
 status: in-progress
 kind: client
-title: A neighborhood takeout spot gets its own website, ordering and AI tools
+title: A neighborhood takeout spot gets a new website and a phone that never drops an order
 clinic: King's Wok
 place: Crown Heights, Brooklyn
-summary: A family-run Chinese takeout spot on Bedford Avenue with loyal regulars and no website of its own. We're building a site with direct ordering, a text back for every missed call, and simple AI tools the owners can run themselves.
+summary: A family-run Chinese takeout spot on Bedford Avenue with loyal regulars. We redid the website, cleaned up the Google profile and set up automatic replies so missed calls and order messages get an answer.
 highlights:
-  - A website with the menu and direct online ordering
-  - Every missed call gets a text back with the order link
-  - Hands-on AI training so the owners can keep it going
+  - A new website built for phones
+  - A Google profile that sends people to the site
+  - Every missed call and order message gets a reply
 deliverables:
-  - Website with full menu, hours and photos
-  - Direct online ordering for pickup and delivery
-  - Missed-call text-back with an order link
-  - Google Business Profile cleanup (website, menu, photos)
-  - AI-drafted review replies the owner approves
-  - Hands-on AI sessions for the owners
+  - New website with menu, hours and directions
+  - Google Business Profile cleanup (website, menu, photos, hours)
+  - Missed-call text-back with a link to order
+  - Automatic replies to order messages
 measure:
-  - Orders placed directly vs. through delivery apps
   - Missed calls that turn into orders
+  - Orders placed directly vs. through delivery apps
   - Google profile views, calls and website clicks
-  - Reviews with a reply
 ---
 
-## Where we're starting
+## Where we started
 
-King's Wok is a Chinese takeout restaurant at 1473 Bedford Ave in Crown Heights, Brooklyn. It has a solid following in the neighborhood, with over 130 Google reviews and a 4.2 rating, and it offers dine-in, takeout and delivery.
+King's Wok is a Chinese takeout restaurant at 1473 Bedford Ave in Crown Heights, Brooklyn. It has a loyal neighborhood following and well over a hundred Google reviews, and it offers dine-in, takeout and delivery.
 
-What it doesn't have is a website. Customers find it on Google Maps, then call or go through a delivery app. When the phone rings during the dinner rush and nobody can pick up, that order goes somewhere else.
+Most people find it on Google Maps, then call or go through a delivery app. The old website didn't help much on a phone, and when the line rang during the dinner rush and nobody could pick up, that order went somewhere else.
 
-## What we're building
+## What we've done so far
 
-**1. A website that sells.** The full menu, hours, photos and directions, built for phones first. Direct ordering for pickup and delivery, so more of each order stays with the restaurant instead of going to app fees.
+**1. A new website.** Menu, hours and directions, built for the phone first, so someone deciding what to eat can get from search to order in a few taps.
 
-**2. A text back for every missed call.** If a call goes unanswered, the caller gets a text within a minute with a link to order online. The customer who was about to try another spot has a reason to stay.
+**2. A Google profile that does its job.** The profile now links to the new site, with the menu, current photos and accurate hours.
 
-**3. A Google profile that does its job.** A link to the new site, the menu, current photos and accurate hours. Reviews get a reply: AI drafts it, the owner approves or edits it before it goes out.
+**3. A reply for every missed call.** If a call goes unanswered, the caller gets a text with a link to order. The customer who was about to try another spot has a reason to stay.
 
-**4. AI the owners can use on their own.** Short, hands-on sessions on everyday tasks: translating specials and signs between Chinese and English, writing a post for a new dish, replying to a customer. The goal is that they don't need us to keep it running.
+**4. Answers to order messages.** Customers who message about an order get a quick automatic reply, so they aren't left waiting while the kitchen is busy.
+
+## What could come next
+
+These are ideas we're discussing with the owners, not live yet:
+
+- **A voice assistant for the dinner rush.** It answers when the line is busy or the restaurant is closed, handles the common questions (hours, delivery area) and texts the order link. Allergy questions always go to a person.
+- **Ordering by text.** Regulars text their usual order, AI turns it into a clean ticket and staff confirm with one tap.
+- **"Your usual?" texts on slow nights.** For customers who opt in. Every order that comes direct instead of through an app keeps the app fee in the restaurant.
+- **One menu that updates everywhere.** A photo of the updated menu or a new special updates the site and Google after the owner approves it.
 
 ## How we'll know it worked
 
-Before anything goes live, we're writing down where things stand today: how orders come in, how many calls go unanswered, how the Google profile performs. We'll update this page with real numbers once the new setup has been running long enough to compare.
+We're writing down where things stand today: how orders come in, how many calls go unanswered and how the Google profile performs. We'll update this page with real numbers once the new setup has run long enough to compare.

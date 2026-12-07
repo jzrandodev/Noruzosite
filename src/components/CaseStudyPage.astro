@@ -2,7 +2,6 @@
 import { getCollection, render, type CollectionEntry } from "astro:content";
 import Base from "../layouts/Base.astro";
 import CaseVisual from "./CaseVisual.astro";
-import CaseExtras from "./CaseExtras.astro";
 import { strings, caseUrl, home, url, type Lang } from "../i18n/strings";
 
 interface Props {
@@ -25,14 +24,13 @@ const all = (await getCollection("case-studies", (c) => c.data.lang === lang)).s
 const idx = all.findIndex((c) => c.data.key === d.key);
 const next = all[(idx + 1) % all.length];
 
-// Working demo + recorded walkthrough for each concept
+// Clickable preview of the site we're building, when there is one
 const demo = {
-  "ceibo-dental": { path: "demo/ceibo-dental/", media: "dental", phone: true },
-  "alameda-family": { path: "demo/alameda/", media: "alameda", phone: false },
+  "five-dental": { path: "demo/five-dental/" },
 }[d.key];
 const dl = {
-  en: { title: "See it working", sub: "This is a real, clickable build, not a mockup. Try it yourself.", cta: "Open the live demo" },
-  es: { title: "Míralo funcionando", sub: "Es un sitio real que puedes usar, no una maqueta. Pruébalo.", cta: "Abrir la demo en vivo" },
+  en: { title: "See the work in progress", sub: "A clickable preview of the new site, not a mockup. It's still being built, so bookings in it aren't sent.", cta: "Open the preview" },
+  es: { title: "Mira el avance", sub: "Una vista previa del sitio nuevo que puedes usar, no una maqueta. Todavía está en construcción, así que las reservas no se envían.", cta: "Abrir la vista previa" },
 }[lang];
 ---
 
@@ -54,7 +52,7 @@ const dl = {
 
     {
       demo && (
-        <section class:list={["cs__demo", { "cs__demo--phone": demo.phone }]}>
+        <section class="cs__demo">
           <div class="cs__demotext">
             <h2>{dl.title}</h2>
             <p>{dl.sub}</p>
@@ -62,17 +60,6 @@ const dl = {
               {dl.cta} ↗
             </a>
           </div>
-          <video
-            class="cs__video"
-            src={url(`media/${demo.media}-${lang}.mp4`)}
-            poster={url(`media/${demo.media}-${lang}.jpg`)}
-            autoplay
-            muted
-            loop
-            playsinline
-            preload="metadata"
-            aria-label={dl.title}
-          />
         </section>
       )
     }
@@ -99,8 +86,6 @@ const dl = {
         <Content />
       </div>
     </div>
-
-    <CaseExtras kind={d.kind} lang={lang} />
 
     <footer class="cs__foot section">
       <div class="cs__cta">
@@ -169,16 +154,13 @@ const dl = {
   }
 
   .cs__demo {
-    display: grid;
-    grid-template-columns: minmax(14rem, 20rem) minmax(0, 1fr);
-    gap: clamp(1.5rem, 5vw, 4rem);
-    align-items: center;
     max-width: 1240px;
     margin: clamp(3rem, 8vh, 5rem) auto 0;
     padding: 0 var(--gutter);
   }
 
   .cs__demotext {
+    max-width: 36rem;
     display: flex;
     flex-direction: column;
     gap: 1rem;
@@ -194,21 +176,6 @@ const dl = {
   .cs__demotext p {
     color: var(--c-ink-soft);
     line-height: 1.6;
-  }
-
-  .cs__video {
-    width: 100%;
-    border-radius: 1.1rem;
-    border: 1px solid var(--c-line);
-    box-shadow: 0 30px 60px -36px rgb(0 0 0 / 0.35);
-    background: var(--c-paper);
-  }
-
-  .cs__demo--phone .cs__video {
-    width: min(100%, 22rem);
-    justify-self: center;
-    border: 0.45rem solid #1c1c1e;
-    border-radius: 2rem;
   }
 
   .cs__layout {
@@ -348,8 +315,7 @@ const dl = {
 
   @media (max-width: 860px) {
     .cs__layout,
-    .cs__foot,
-    .cs__demo {
+    .cs__foot {
       grid-template-columns: 1fr;
     }
 

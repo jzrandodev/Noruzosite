@@ -1,18 +1,21 @@
 ---
-// Thin bar on every demo page so nobody mistakes a fictional clinic for a real one.
+// Thin bar on every demo page so nobody mistakes a preview for the clinic's live site.
+// label/note are the Spanish defaults; the page's script swaps them per language.
 import { url } from "../../i18n/strings";
 interface Props {
   clinic: string;
   back: string; // path (no base); "" goes to the home page
+  label: string;
+  note: string;
 }
-const { clinic, back } = Astro.props;
+const { clinic, back, label, note } = Astro.props;
 ---
 
 <div class="demo-banner" role="note">
   <span>
-    <b data-i18n="demo.label">Example by Noruzo</b>
+    <b data-i18n="demo.label">{label}</b>
     <span class="demo-banner__sep" aria-hidden="true">·</span>
-    <span data-i18n="demo.fictional" data-clinic={clinic}>{clinic} is an example practice</span>
+    <span data-i18n="demo.note" data-clinic={clinic}>{note}</span>
   </span>
   <a href={url(back)} data-i18n="demo.back">Go to Noruzo →</a>
 </div>

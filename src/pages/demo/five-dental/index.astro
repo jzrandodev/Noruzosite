@@ -10,23 +10,23 @@ import { url } from "../../../i18n/strings";
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Ceibo Dental · Example by Noruzo</title>
-    <meta name="description" content="Example by Noruzo: a Spanish-first website for an example family dental practice." />
+    <title>Five Dental · Site preview by Noruzo</title>
+    <meta name="description" content="Preview by Noruzo: the Spanish-first website we are building for Five Dental in Park Slope, Brooklyn." />
     <meta name="robots" content="noindex" />
     <meta name="theme-color" content="#fbf7f1" />
     <link rel="icon" href={url("favicon.svg")} type="image/svg+xml" />
   </head>
   <body>
-    <DemoBanner clinic="Ceibo Dental" back="" />
+    <DemoBanner clinic="Five Dental" back="" label="Vista previa de Noruzo" note="Sitio en construcción para Five Dental. Para citas, llama al (347) 429-8555." />
 
     <header class="hdr" data-hdr>
-      <a class="logo" href="#inicio" aria-label="Ceibo Dental">
+      <a class="logo" href="#inicio" aria-label="Five Dental">
         <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true">
           <circle cx="16" cy="16" r="16" fill="var(--red)" />
           <path d="M16 7c2.6 3 3.8 5.8 3.8 8.3 0 2.6-1.6 4.4-3.8 4.4s-3.8-1.8-3.8-4.4C12.2 12.8 13.4 10 16 7z" fill="#fbf7f1" />
           <path d="M16 19.7V25" stroke="#fbf7f1" stroke-width="1.6" stroke-linecap="round" />
         </svg>
-        <span>Ceibo <em>Dental</em></span>
+        <span>Five <em>Dental</em></span>
       </a>
       <nav class="hdr__nav" aria-label="Principal">
         <a href="#servicios" data-i18n="nav.services">Servicios</a>
@@ -46,21 +46,21 @@ import { url } from "../../../i18n/strings";
     <main id="inicio">
       <section class="hero">
         <div class="hero__text">
-          <p class="eyebrow" data-i18n="hero.eyebrow">Dentista familiar en Washington Heights</p>
+          <p class="eyebrow" data-i18n="hero.eyebrow">Dentista en Park Slope, Brooklyn</p>
           <h1 data-i18n="hero.title">Tu sonrisa, en tu idioma.</h1>
           <p class="hero__sub" data-i18n="hero.sub">
-            Limpiezas, empastes y urgencias para toda la familia. Te atendemos en español, sin vueltas y con precios claros.
+            Limpiezas, empastes, coronas, implantes e Invisalign para toda la familia, a pasos de Prospect Park.
           </p>
           <ul class="chips" role="list">
             <li data-i18n="hero.chip1">Abierto sábados</li>
-            <li data-i18n="hero.chip2">Aceptamos Medicaid</li>
-            <li data-i18n="hero.chip3">Limpieza desde $95</li>
+            <li data-i18n="hero.chip2">Planes PPO</li>
+            <li data-i18n="hero.chip3">Invisalign</li>
           </ul>
           <div class="hero__ctas">
             <button class="btn" type="button" data-open-booking data-i18n="cta.book">Reservar cita</button>
-            <a class="btn btn--wa" href="#" data-wa>
-              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3z"/></svg>
-              <span data-i18n="cta.whatsapp">Escríbenos por WhatsApp</span>
+            <a class="btn btn--wa" href="tel:+13474298555">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+              <span data-i18n="cta.call">Llama al (347) 429-8555</span>
             </a>
           </div>
         </div>
@@ -68,7 +68,7 @@ import { url } from "../../../i18n/strings";
         <aside class="next" aria-live="polite">
           <p class="next__label" data-i18n="next.label">Próximo horario disponible</p>
           <p class="next__time" data-next-time>Hoy, 3:15 pm</p>
-          <p class="next__who" data-i18n="next.who">con la Dra. Valeria Ríos</p>
+          <p class="next__who" data-i18n="next.who">Horarios de muestra en esta vista previa</p>
           <button class="btn btn--ghost" type="button" data-open-booking data-book-next data-i18n="next.cta">Reservar este horario</button>
           <div class="next__art" aria-hidden="true">
             <span class="blob blob--1"></span>
@@ -83,21 +83,21 @@ import { url } from "../../../i18n/strings";
           <span class="fact__icon" aria-hidden="true">◷</span>
           <div>
             <b data-i18n="facts.hoursT">Horario</b>
-            <span data-i18n="facts.hours">Lun a vie 9 am a 7 pm · Sáb 9 am a 2 pm</span>
+            <span data-i18n="facts.hours">Lun a vie desde las 8 am · Sáb 10 am a 2 pm</span>
           </div>
         </div>
         <div class="fact">
           <span class="fact__icon" aria-hidden="true">✚</span>
           <div>
             <b data-i18n="facts.insT">Seguros</b>
-            <span data-i18n="facts.ins">Medicaid, Fidelis, Healthfirst, MetroPlus y más</span>
+            <span data-i18n="facts.ins">Planes PPO: Aetna, Cigna, Guardian, MetLife y más</span>
           </div>
         </div>
         <div class="fact">
           <span class="fact__icon" aria-hidden="true">⌖</span>
           <div>
             <b data-i18n="facts.whereT">Dónde</b>
-            <span data-i18n="facts.where">Broadway y W 174th St · Tren A y 1</span>
+            <span data-i18n="facts.where">555 5th Ave, Suite 3 · Park Slope</span>
           </div>
         </div>
       </section>
@@ -105,8 +105,8 @@ import { url } from "../../../i18n/strings";
       <section class="sec" id="servicios">
         <header class="sec__head">
           <p class="eyebrow" data-i18n="svc.eyebrow">Servicios</p>
-          <h2 data-i18n="svc.title">Precios claros, sin sorpresas</h2>
-          <p data-i18n="svc.sub">Precios de referencia sin seguro. Con seguro, muchas veces pagas $0. Te confirmamos antes de empezar.</p>
+          <h2 data-i18n="svc.title">Todo en un solo consultorio</h2>
+          <p data-i18n="svc.sub">Preventiva, estética, restauración, ortodoncia y cirugía oral.</p>
         </header>
         <ul class="svc" role="list" data-services></ul>
       </section>
@@ -115,11 +115,11 @@ import { url } from "../../../i18n/strings";
         <header class="sec__head">
           <p class="eyebrow" data-i18n="ins.eyebrow">Seguros</p>
           <h2 data-i18n="ins.title">¿Aceptan mi seguro?</h2>
-          <p data-i18n="ins.sub">Escribe el nombre de tu plan y te decimos al instante.</p>
+          <p data-i18n="ins.sub">Trabajamos con planes PPO. Escribe el nombre de tu plan.</p>
         </header>
         <div class="ins">
           <label class="visually-hidden" for="ins-q" data-i18n="ins.label">Nombre de tu seguro</label>
-          <input id="ins-q" class="ins__input" type="search" autocomplete="off" data-ins-input placeholder="Ej: Medicaid, Fidelis…" />
+          <input id="ins-q" class="ins__input" type="search" autocomplete="off" data-ins-input placeholder="Ej: Aetna, MetLife…" />
           <p class="ins__result" data-ins-result aria-live="polite"></p>
           <ul class="ins__list" role="list" data-ins-list></ul>
         </div>
@@ -128,23 +128,23 @@ import { url } from "../../../i18n/strings";
       <section class="sec" id="equipo">
         <header class="sec__head">
           <p class="eyebrow" data-i18n="team.eyebrow">Equipo</p>
-          <h2 data-i18n="team.title">Te atendemos en tu idioma</h2>
+          <h2 data-i18n="team.title">Nuestro equipo</h2>
         </header>
         <ul class="team" role="list">
           <li class="doc">
-            <span class="doc__av" aria-hidden="true">VR</span>
-            <b>Dra. Valeria Ríos</b>
-            <span data-i18n="team.d1">Odontología general · Habla español e inglés</span>
+            <span class="doc__av" aria-hidden="true">PL</span>
+            <b>Dr. Paul Lee</b>
+            <span data-i18n="team.d1">Odontología general</span>
           </li>
           <li class="doc">
-            <span class="doc__av doc__av--2" aria-hidden="true">MP</span>
-            <b>Dr. Martín Peña</b>
-            <span data-i18n="team.d2">Odontopediatría · Habla español e inglés</span>
+            <span class="doc__av doc__av--2" aria-hidden="true">VC</span>
+            <b>Dr. Victor Chow</b>
+            <span data-i18n="team.d2">Odontología general</span>
           </li>
           <li class="doc">
-            <span class="doc__av doc__av--3" aria-hidden="true">LC</span>
-            <b>Lucía Cabrera</b>
-            <span data-i18n="team.d3">Recepción · Te ayuda con seguros y pagos</span>
+            <span class="doc__av doc__av--3" aria-hidden="true">WH</span>
+            <b>Dr. Woo Sang Hwang</b>
+            <span data-i18n="team.d3">Ortodoncia</span>
           </li>
         </ul>
       </section>
@@ -160,9 +160,9 @@ import { url } from "../../../i18n/strings";
       <section class="sec visit" id="visita">
         <div>
           <p class="eyebrow" data-i18n="visit.eyebrow">Visítanos</p>
-          <h2 data-i18n="visit.title">Estamos a dos cuadras del tren</h2>
-          <p data-i18n="visit.addr">Broadway y W 174th St, Washington Heights, NY</p>
-          <p>(212) 555-0142</p>
+          <h2 data-i18n="visit.title">En la Quinta Avenida de Park Slope</h2>
+          <p data-i18n="visit.addr">555 5th Ave, Suite 3, Brooklyn, NY 11215</p>
+          <p><a href="tel:+13474298555">(347) 429-8555</a></p>
           <div class="hero__ctas">
             <button class="btn" type="button" data-open-booking data-i18n="cta.book">Reservar cita</button>
           </div>
@@ -172,19 +172,18 @@ import { url } from "../../../i18n/strings";
           <span class="map__road map__road--2"></span>
           <span class="map__road map__road--3"></span>
           <span class="map__pin"></span>
-          <span class="map__label">Ceibo Dental</span>
-          <span class="map__train">A · 1</span>
+          <span class="map__label">Five Dental</span>
         </div>
       </section>
     </main>
 
     <footer class="ftr">
-      <span>© Ceibo Dental</span>
-      <span data-i18n="footer.note">Sitio de ejemplo diseñado por Noruzo.</span>
+      <span>© Five Dental</span>
+      <span data-i18n="footer.note">Vista previa en construcción, diseñada por Noruzo.</span>
     </footer>
 
-    <a class="fab" href="#" data-wa aria-label="WhatsApp">
-      <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>
+    <a class="fab" href="tel:+13474298555" aria-label="Llamar a Five Dental">
+      <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
     </a>
 
     <!-- Booking flow -->
@@ -239,8 +238,9 @@ import { url } from "../../../i18n/strings";
           <span class="done__check" aria-hidden="true">✓</span>
           <h2 data-done-title>¡Listo!</h2>
           <p class="done__sum" data-done-sum></p>
+          <p class="hint" data-i18n="bk.preview">Así se verá tu confirmación. Esta vista previa no reserva citas.</p>
           <div class="wa-prev">
-            <p class="wa-prev__head">Ceibo Dental · WhatsApp</p>
+            <p class="wa-prev__head">Five Dental · WhatsApp</p>
             <div class="wa-prev__bub" data-done-msg></div>
           </div>
           <button class="btn btn--ghost btn--block" type="button" data-close-booking data-i18n="bk.close">Volver al sitio</button>
@@ -257,52 +257,51 @@ import { url } from "../../../i18n/strings";
       type L = "es" | "en";
       const T: Record<L, Record<string, string>> = {
         es: {
-          "demo.label": "Ejemplo de Noruzo",
-          "demo.fictional": "{c} es una clínica de ejemplo",
+          "demo.label": "Vista previa de Noruzo",
+          "demo.note": "Sitio en construcción para {c}. Para citas, llama al (347) 429-8555.",
           "demo.back": "Ir a Noruzo →",
           "nav.services": "Servicios",
           "nav.insurance": "Seguros",
           "nav.team": "Equipo",
           "nav.visit": "Visítanos",
           "cta.book": "Reservar cita",
-          "cta.whatsapp": "Escríbenos por WhatsApp",
-          "hero.eyebrow": "Dentista familiar en Washington Heights",
+          "cta.call": "Llama al (347) 429-8555",
+          "hero.eyebrow": "Dentista en Park Slope, Brooklyn",
           "hero.title": "Tu sonrisa, en tu idioma.",
-          "hero.sub": "Limpiezas, empastes y urgencias para toda la familia. Te atendemos en español, sin vueltas y con precios claros.",
+          "hero.sub": "Limpiezas, empastes, coronas, implantes e Invisalign para toda la familia, a pasos de Prospect Park.",
           "hero.chip1": "Abierto sábados",
-          "hero.chip2": "Aceptamos Medicaid",
-          "hero.chip3": "Limpieza desde $95",
+          "hero.chip2": "Planes PPO",
+          "hero.chip3": "Invisalign",
           "next.label": "Próximo horario disponible",
           "next.time": "Hoy, 3:15 pm",
-          "next.who": "con la Dra. Valeria Ríos",
+          "next.who": "Horarios de muestra en esta vista previa",
           "next.cta": "Reservar este horario",
           "facts.hoursT": "Horario",
-          "facts.hours": "Lun a vie 9 am a 7 pm · Sáb 9 am a 2 pm",
+          "facts.hours": "Lun a vie desde las 8 am · Sáb 10 am a 2 pm",
           "facts.insT": "Seguros",
-          "facts.ins": "Medicaid, Fidelis, Healthfirst, MetroPlus y más",
+          "facts.ins": "Planes PPO: Aetna, Cigna, Guardian, MetLife y más",
           "facts.whereT": "Dónde",
-          "facts.where": "Broadway y W 174th St · Tren A y 1",
+          "facts.where": "555 5th Ave, Suite 3 · Park Slope",
           "svc.eyebrow": "Servicios",
-          "svc.title": "Precios claros, sin sorpresas",
-          "svc.sub": "Precios de referencia sin seguro. Con seguro, muchas veces pagas $0. Te confirmamos antes de empezar.",
+          "svc.title": "Todo en un solo consultorio",
+          "svc.sub": "Preventiva, estética, restauración, ortodoncia y cirugía oral.",
           "ins.eyebrow": "Seguros",
           "ins.title": "¿Aceptan mi seguro?",
-          "ins.sub": "Escribe el nombre de tu plan y te decimos al instante.",
+          "ins.sub": "Trabajamos con planes PPO. Escribe el nombre de tu plan.",
           "ins.label": "Nombre de tu seguro",
-          "ins.ph": "Ej: Medicaid, Fidelis…",
-          "ins.yes": "Sí, aceptamos {p}. Trae tu tarjeta el día de la cita.",
-          "ins.no": "No vemos \"{p}\" en la lista. Escríbenos por WhatsApp y lo revisamos por ti.",
+          "ins.ph": "Ej: Aetna, MetLife…",
+          "ins.yes": "{p} está en nuestra lista. Llámanos para confirmar tu plan antes de la cita.",
+          "ins.no": "No vemos \"{p}\" en la lista. Llámanos y lo revisamos contigo.",
           "team.eyebrow": "Equipo",
-          "team.title": "Te atendemos en tu idioma",
-          "team.d1": "Odontología general · Habla español e inglés",
-          "team.d2": "Odontopediatría · Habla español e inglés",
-          "team.d3": "Recepción · Te ayuda con seguros y pagos",
+          "team.title": "Nuestro equipo",
+          "team.d1": "Odontología general",
+          "team.d2": "Odontología general",
+          "team.d3": "Ortodoncia",
           "faq.title": "Preguntas frecuentes",
           "visit.eyebrow": "Visítanos",
-          "visit.title": "Estamos a dos cuadras del tren",
-          "visit.addr": "Broadway y W 174th St, Washington Heights, NY",
-          "footer.note": "Sitio de ejemplo diseñado por Noruzo.",
-          "from": "desde",
+          "visit.title": "En la Quinta Avenida de Park Slope",
+          "visit.addr": "555 5th Ave, Suite 3, Brooklyn, NY 11215",
+          "footer.note": "Vista previa en construcción, diseñada por Noruzo.",
           "bk.step": "Paso {n} de 3",
           "bk.s1": "¿Por qué nos visitas?",
           "bk.s2": "Elige un horario",
@@ -320,56 +319,56 @@ import { url } from "../../../i18n/strings";
           "bk.err": "Escribe tu nombre y un celular de 10 dígitos.",
           "bk.done": "¡Listo, {n}!",
           "bk.sum": "{r} · {d} a las {t}",
-          "bk.msg": "Hola {n} 👋 Tu cita en Ceibo Dental está confirmada: {d}, {t}. Responde CAMBIAR si necesitas otro horario.",
+          "bk.msg": "Hola {n} 👋 Tu cita en Five Dental está confirmada: {d}, {t}. Responde CAMBIAR si necesitas otro horario.",
+          "bk.preview": "Así se verá tu confirmación. Esta vista previa no reserva citas.",
           today: "Hoy",
         },
         en: {
-          "demo.label": "Example by Noruzo",
-          "demo.fictional": "{c} is an example practice",
+          "demo.label": "Preview by Noruzo",
+          "demo.note": "Site in progress for {c}. To book, call (347) 429-8555.",
           "demo.back": "Go to Noruzo →",
           "nav.services": "Services",
           "nav.insurance": "Insurance",
           "nav.team": "Team",
           "nav.visit": "Visit us",
           "cta.book": "Book a visit",
-          "cta.whatsapp": "Message us on WhatsApp",
-          "hero.eyebrow": "Family dentist in Washington Heights",
+          "cta.call": "Call (347) 429-8555",
+          "hero.eyebrow": "Dentist in Park Slope, Brooklyn",
           "hero.title": "Your smile, in your language.",
-          "hero.sub": "Cleanings, fillings and same-day emergencies for the whole family. Clear prices, no runaround.",
+          "hero.sub": "Cleanings, fillings, crowns, implants and Invisalign for the whole family, steps from Prospect Park.",
           "hero.chip1": "Open Saturdays",
-          "hero.chip2": "We take Medicaid",
-          "hero.chip3": "Cleaning from $95",
+          "hero.chip2": "PPO plans",
+          "hero.chip3": "Invisalign",
           "next.label": "Next available time",
           "next.time": "Today, 3:15 pm",
-          "next.who": "with Dr. Valeria Ríos",
+          "next.who": "Sample times in this preview",
           "next.cta": "Book this time",
           "facts.hoursT": "Hours",
-          "facts.hours": "Mon to Fri 9 am to 7 pm · Sat 9 am to 2 pm",
+          "facts.hours": "Mon to Fri from 8 am · Sat 10 am to 2 pm",
           "facts.insT": "Insurance",
-          "facts.ins": "Medicaid, Fidelis, Healthfirst, MetroPlus and more",
+          "facts.ins": "PPO plans: Aetna, Cigna, Guardian, MetLife and more",
           "facts.whereT": "Where",
-          "facts.where": "Broadway & W 174th St · A and 1 trains",
+          "facts.where": "555 5th Ave, Suite 3 · Park Slope",
           "svc.eyebrow": "Services",
-          "svc.title": "Clear prices, no surprises",
-          "svc.sub": "Reference prices without insurance. With insurance you often pay $0. We confirm before we start.",
+          "svc.title": "Everything in one office",
+          "svc.sub": "Preventive, cosmetic, restorative, orthodontics and oral surgery.",
           "ins.eyebrow": "Insurance",
           "ins.title": "Do you take my insurance?",
-          "ins.sub": "Type your plan's name and we'll tell you right away.",
+          "ins.sub": "We work with PPO plans. Type your plan's name.",
           "ins.label": "Your insurance name",
-          "ins.ph": "e.g. Medicaid, Fidelis…",
-          "ins.yes": "Yes, we take {p}. Bring your card to your visit.",
-          "ins.no": "We don't see \"{p}\" on our list. Message us on WhatsApp and we'll check for you.",
+          "ins.ph": "e.g. Aetna, MetLife…",
+          "ins.yes": "{p} is on our list. Call us to confirm your plan before your visit.",
+          "ins.no": "We don't see \"{p}\" on our list. Call us and we'll check with you.",
           "team.eyebrow": "Team",
-          "team.title": "Care in your language",
-          "team.d1": "General dentistry · Speaks Spanish and English",
-          "team.d2": "Pediatric dentistry · Speaks Spanish and English",
-          "team.d3": "Front desk · Helps with insurance and payments",
+          "team.title": "Our team",
+          "team.d1": "General dentistry",
+          "team.d2": "General dentistry",
+          "team.d3": "Orthodontics",
           "faq.title": "Common questions",
           "visit.eyebrow": "Visit us",
-          "visit.title": "Two blocks from the train",
-          "visit.addr": "Broadway & W 174th St, Washington Heights, NY",
-          "footer.note": "Example site designed by Noruzo.",
-          "from": "from",
+          "visit.title": "On Fifth Avenue in Park Slope",
+          "visit.addr": "555 5th Ave, Suite 3, Brooklyn, NY 11215",
+          "footer.note": "Preview in progress, designed by Noruzo.",
           "bk.step": "Step {n} of 3",
           "bk.s1": "What's the visit for?",
           "bk.s2": "Pick a time",
@@ -387,40 +386,41 @@ import { url } from "../../../i18n/strings";
           "bk.err": "Add your name and a 10-digit mobile number.",
           "bk.done": "You're all set, {n}!",
           "bk.sum": "{r} · {d} at {t}",
-          "bk.msg": "Hi {n} 👋 Your visit at Ceibo Dental is confirmed: {d}, {t}. Reply CHANGE if you need a different time.",
+          "bk.msg": "Hi {n} 👋 Your visit at Five Dental is confirmed: {d}, {t}. Reply CHANGE if you need a different time.",
+          "bk.preview": "This is how your confirmation will look. This preview doesn't book visits.",
           today: "Today",
         },
       };
 
       const SERVICES = [
-        { icon: "✦", es: ["Limpieza y revisión", "Cada 6 meses. Incluye radiografías."], en: ["Cleaning and checkup", "Every 6 months. X-rays included."], price: 95 },
-        { icon: "◐", es: ["Empastes", "Del color de tu diente, en una sola visita."], en: ["Fillings", "Tooth-colored, done in one visit."], price: 150 },
-        { icon: "✚", es: ["Urgencias", "Dolor o diente roto. Te vemos el mismo día."], en: ["Emergencies", "Pain or a broken tooth. Seen same day."], price: 120 },
-        { icon: "☺", es: ["Niños", "Primera visita desde el primer diente."], en: ["Kids", "First visit from the first tooth."], price: 75 },
-        { icon: "◇", es: ["Tratamiento de conducto", "Salva tu diente en vez de sacarlo."], en: ["Root canal", "Saves your tooth instead of pulling it."], price: 650 },
-        { icon: "☀", es: ["Blanqueamiento", "En consultorio, en una hora."], en: ["Whitening", "In office, in about an hour."], price: 250 },
+        { icon: "✦", es: ["Limpieza y revisión", "Limpiezas, exámenes y selladores."], en: ["Cleaning and checkup", "Cleanings, exams and sealants."] },
+        { icon: "◐", es: ["Empastes", "Del color de tu diente."], en: ["Fillings", "Tooth-colored."] },
+        { icon: "✚", es: ["Coronas e implantes", "Coronas, puentes, implantes y dentaduras."], en: ["Crowns and implants", "Crowns, bridges, implants and dentures."] },
+        { icon: "◇", es: ["Tratamiento de conducto", "Salva tu diente en vez de sacarlo."], en: ["Root canal", "Saves your tooth instead of pulling it."] },
+        { icon: "☺", es: ["Invisalign", "Alineadores transparentes y retenedores."], en: ["Invisalign", "Clear aligners and retainers."] },
+        { icon: "☀", es: ["Blanqueamiento y carillas", "Para una sonrisa más blanca."], en: ["Whitening and veneers", "For a brighter smile."] },
       ];
 
-      const INSURANCE = ["Medicaid", "Fidelis Care", "Healthfirst", "MetroPlus", "EmblemHealth", "Delta Dental", "Cigna Dental", "UnitedHealthcare Dental", "Aetna Dental", "Child Health Plus"];
+      const INSURANCE = ["Aetna", "Cigna", "Guardian", "MetLife", "UnitedHealthcare"];
 
       const FAQ = {
         es: [
-          ["¿Atienden urgencias el mismo día?", "Sí. Si tienes dolor o se te rompió un diente, escríbenos por WhatsApp o reserva el primer horario libre. Guardamos espacios todos los días para urgencias."],
-          ["¿Qué pasa si no tengo seguro?", "Te damos el precio antes de empezar y ofrecemos planes de pago sin intereses para tratamientos de más de $300."],
-          ["¿Puedo traer a mis hijos a la misma cita?", "Sí. Reserva una cita por persona y te ponemos los horarios seguidos."],
-          ["¿Necesito un número de seguro social?", "No. Solo tu nombre, tu teléfono y, si tienes, la tarjeta de tu seguro."],
+          ["¿Qué seguros aceptan?", "Trabajamos con planes PPO, como Aetna, Cigna, Guardian, MetLife y UnitedHealthcare. Llámanos para confirmar tu plan antes de la cita."],
+          ["¿Abren los sábados?", "Sí, de 10 am a 2 pm."],
+          ["¿Hacen Invisalign?", "Sí. Tenemos ortodoncista en el equipo para alineadores transparentes y retenedores."],
+          ["¿Dónde están?", "En 555 5th Ave, Suite 3, en Park Slope, Brooklyn."],
         ],
         en: [
-          ["Do you see emergencies the same day?", "Yes. If you're in pain or broke a tooth, message us on WhatsApp or book the first open time. We keep slots open every day for emergencies."],
-          ["What if I don't have insurance?", "We give you the price before we start and offer interest-free payment plans for treatments over $300."],
-          ["Can I bring my kids to the same visit?", "Yes. Book one visit per person and we'll put the times back to back."],
-          ["Do I need a Social Security number?", "No. Just your name, phone number and your insurance card if you have one."],
+          ["Which insurance do you take?", "We work with PPO plans such as Aetna, Cigna, Guardian, MetLife and UnitedHealthcare. Call us to confirm your plan before your visit."],
+          ["Are you open on Saturdays?", "Yes, from 10 am to 2 pm."],
+          ["Do you do Invisalign?", "Yes. An orthodontist on our team handles clear aligners and retainers."],
+          ["Where are you?", "At 555 5th Ave, Suite 3, in Park Slope, Brooklyn."],
         ],
       };
 
       const REASONS = {
-        es: [["Limpieza o revisión", "30 min"], ["Dolor o urgencia", "Hoy mismo"], ["Cita para niños", "30 min"], ["Otra cosa", "Te llamamos"]],
-        en: [["Cleaning or checkup", "30 min"], ["Pain or emergency", "Same day"], ["Kids' visit", "30 min"], ["Something else", "We'll call you"]],
+        es: [["Limpieza o revisión", "30 min"], ["Dolor o urgencia", "Lo antes posible"], ["Invisalign", "Consulta"], ["Otra cosa", "Te llamamos"]],
+        en: [["Cleaning or checkup", "30 min"], ["Pain or emergency", "As soon as possible"], ["Invisalign", "Consultation"], ["Something else", "We'll call you"]],
       };
 
       const DAYS = {
@@ -438,7 +438,7 @@ import { url } from "../../../i18n/strings";
       const qs = new URLSearchParams(location.search);
       const stored = (() => {
         try {
-          return localStorage.getItem("ceibo-lang");
+          return localStorage.getItem("five-lang");
         } catch {
           return null;
         }
@@ -471,7 +471,6 @@ import { url } from "../../../i18n/strings";
           (s) => `<li class="svc__item">
               <span class="svc__icon" aria-hidden="true">${s.icon}</span>
               <div><b>${s[lang][0]}</b><p>${s[lang][1]}</p></div>
-              <span class="svc__price"><small>${t("from")}</small>$${s.price}</span>
             </li>`,
         ).join("");
 
@@ -479,12 +478,6 @@ import { url } from "../../../i18n/strings";
           .map(([q, a]) => `<details class="faq__item"><summary>${q}</summary><p>${a}</p></details>`)
           .join("");
 
-        const msg = lang === "es" ? "Hola, quiero reservar una cita en Ceibo Dental." : "Hi, I'd like to book a visit at Ceibo Dental.";
-        for (const a of $$<HTMLAnchorElement>("[data-wa]")) {
-          a.href = `https://wa.me/12125550142?text=${encodeURIComponent(msg)}`;
-          a.target = "_blank";
-          a.rel = "noopener noreferrer";
-        }
         renderInsurance();
         renderBooking();
       }
@@ -573,7 +566,7 @@ import { url } from "../../../i18n/strings";
         if (el.dataset.langBtn) {
           lang = el.dataset.langBtn as L;
           try {
-            localStorage.setItem("ceibo-lang", lang);
+            localStorage.setItem("five-lang", lang);
           } catch {}
           renderStatic();
         } else if (el.hasAttribute("data-open-booking")) open(el.hasAttribute("data-book-next"));
@@ -1064,17 +1057,6 @@ import { url } from "../../../i18n/strings";
     margin-top: 0.2rem;
   }
 
-  .svc__price {
-    font: 600 1.4rem/1 var(--serif);
-    color: var(--red);
-  }
-
-  .svc__price small {
-    font: 500 0.75rem var(--sans);
-    color: var(--ink-soft);
-    margin-right: 0.35rem;
-  }
-
   /* insurance */
   .ins > * {
     max-width: 44rem;
@@ -1299,18 +1281,6 @@ import { url } from "../../../i18n/strings";
     padding: 0.35rem 0.6rem;
     font-size: 0.8rem;
     font-weight: 600;
-  }
-
-  .map__train {
-    position: absolute;
-    left: 30%;
-    top: 58%;
-    background: var(--green);
-    color: #fff;
-    border-radius: 99px;
-    padding: 0.25rem 0.6rem;
-    font-size: 0.72rem;
-    font-weight: 700;
   }
 
   .ftr {

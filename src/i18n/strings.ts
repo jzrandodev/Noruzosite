@@ -108,8 +108,8 @@ const en = {
   },
   cases: {
     chip: "Work",
-    title: 'Real work and <em class="t-tilt">examples</em>',
-    sub: "A real Brooklyn business we're working with right now, plus an example practice that shows how we work. Real clients and examples are clearly labeled.",
+    title: 'Real clients, <em class="t-tilt">real work</em>',
+    sub: "Two Brooklyn businesses we're working with right now. Both projects are in progress, so we show what we've built, not results we don't have yet.",
     conceptBadge: "Example practice",
     inProgressBadge: "Real client · In progress",
     inProgressNote: "This is a real client, not an example. The project is in progress, and we'll share results once there are real numbers.",
@@ -269,8 +269,8 @@ const es: Strings = {
   },
   cases: {
     chip: "Trabajo",
-    title: 'Trabajo real y <em class="t-tilt">ejemplos</em>',
-    sub: "Un negocio real de Brooklyn con el que estamos trabajando ahora, más una clínica de ejemplo que muestra cómo trabajamos. Los clientes reales y los ejemplos están marcados.",
+    title: 'Clientes reales, <em class="t-tilt">trabajo real</em>',
+    sub: "Dos negocios de Brooklyn con los que estamos trabajando ahora. Los dos proyectos están en curso, así que mostramos lo que hicimos, no resultados que todavía no tenemos.",
     conceptBadge: "Clínica de ejemplo",
     inProgressBadge: "Cliente real · En curso",
     inProgressNote: "Este es un cliente real, no un ejemplo. El proyecto está en curso y compartiremos resultados cuando haya números reales.",

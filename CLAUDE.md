@@ -13,12 +13,13 @@ Agency site for Noruzo: bilingual (Spanish-first) websites and patient systems f
 - Vercel needs env vars `PUBLIC_SUPABASE_URL` and `PUBLIC_SUPABASE_ANON_KEY` for the contact form.
 - All marketing copy, EN and ES: `src/i18n/strings.ts`. Edit text there, not in components.
 - Pages: `/` (EN), `/es/` (ES), case studies at `/work/<key>/` and `/es/casos/<key>/` (markdown in `src/content/case-studies/{en,es}/`, shared `key` field).
-- Concept demos (fictional clinics, always keep the DemoBanner): `/demo/ceibo-dental/` (clinic site + booking) and `/demo/alameda/` (front desk + phone simulator; `?autoplay=1`, `?lang=en`, `?speed=2`).
-- Demo videos and posters: `public/media/`. Contact form posts to the Supabase `lead` edge function.
+- Case studies are real clients, both in progress: King's Wok (Crown Heights restaurant) and Five Dental (555 5th Ave, Park Slope). Only claim what's done; ideas go under "What could come next".
+- `/demo/five-dental/`: clickable preview of the Five Dental site in progress, real public details only (hours, PPO plans, dentists). Keep the DemoBanner with the office phone, and the note that bookings there aren't sent.
+- Contact form posts to the Supabase `lead` edge function.
 
 ## Rules
 - Spanish is neutral Latin American (no "turno", "acá"); Juan is Argentine but the audience is mostly Dominican, Mexican, Central American.
-- Never invent client results or testimonials. Concept work stays labeled as concept.
+- Never invent client results or testimonials. Planned work stays labeled as planned.
 - Plain, short copy. No em dashes in copy.
 
 ## Open items
