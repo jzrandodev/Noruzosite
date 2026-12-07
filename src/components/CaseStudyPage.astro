@@ -74,12 +74,16 @@ const dl = {
             {d.deliverables.map((x) => <li>{x}</li>)}
           </ul>
         </div>
-        <div class="cs__list">
-          <h2 class="t-label">{d.concept ? t.measure : t.measureClient}</h2>
-          <ul role="list">
-            {d.measure.map((x) => <li>{x}</li>)}
-          </ul>
-        </div>
+        {
+          d.measure.length > 0 && (
+            <div class="cs__list">
+              <h2 class="t-label">{d.concept ? t.measure : t.measureClient}</h2>
+              <ul role="list">
+                {d.measure.map((x) => <li>{x}</li>)}
+              </ul>
+            </div>
+          )
+        }
       </aside>
 
       <div class="cs__prose">

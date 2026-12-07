@@ -19,7 +19,7 @@ const caseStudies = defineCollection({
     summary: z.string(),
     highlights: z.array(z.string()),
     deliverables: z.array(z.string()),
-    measure: z.array(z.string()),
+    measure: z.array(z.string()).default([]),
   }),
 });
 
