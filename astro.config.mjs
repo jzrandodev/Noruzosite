@@ -2,12 +2,9 @@
 import { defineConfig } from "astro/config";
 import sitemap from "@astrojs/sitemap";
 
-// site/base are set for GitHub Pages project hosting.
-// When pushing to github.com/<user>/<repo>, set base to "/<repo>" — or remove
-// both once a custom domain is attached.
+// Served from the custom domain via GitHub Pages (see public/CNAME).
 export default defineConfig({
-  site: "https://jzrandodev.github.io",
-  base: "/Noruzosite",
+  site: "https://noruzostudio.com",
   integrations: [
     sitemap({
       // Keep the private studio and the dynamic blog template out of the sitemap.
