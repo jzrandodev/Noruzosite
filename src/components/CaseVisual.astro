@@ -2,14 +2,24 @@
 // Illustrative UI for the concept case studies. Built in HTML/CSS so it
 // stays crisp, and so the Spanish copy is real text, not a screenshot.
 interface Props {
-  kind: "website" | "system";
+  kind: "website" | "system" | "client";
+  name?: string;
+  place?: string;
   variant?: "card" | "full";
 }
-const { kind, variant = "full" } = Astro.props;
+const { kind, name, place, variant = "full" } = Astro.props;
 const full = variant === "full";
 ---
 
 <div class={`cv cv--${kind} cv--${variant}`} aria-hidden="true">
+  {
+    kind === "client" && (
+      <div class="cv-client">
+        <span class="cv-client__name">{name}</span>
+        <span class="cv-client__place">{place}</span>
+      </div>
+    )
+  }
   {
     kind === "website" && (
       <>
@@ -138,6 +148,29 @@ const full = variant === "full";
 </div>
 
 <style>
+  .cv-client {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5em;
+    padding: 2em;
+    text-align: center;
+    color: var(--c-paper);
+  }
+
+  .cv-client__name {
+    font-size: clamp(1.8rem, 4vw, 3rem);
+    font-weight: 600;
+    letter-spacing: -0.03em;
+  }
+
+  .cv-client__place {
+    opacity: 0.6;
+    font-size: 0.9rem;
+  }
+
   .cv {
     display: flex;
     justify-content: center;
