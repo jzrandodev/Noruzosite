@@ -14,7 +14,7 @@ Agency site for Noruzo: bilingual (Spanish-first) websites and patient systems f
 - All marketing copy, EN and ES: `src/i18n/strings.ts`. Edit text there, not in components.
 - Pages: `/` (EN), `/es/` (ES), case studies at `/work/<key>/` and `/es/casos/<key>/` (markdown in `src/content/case-studies/{en,es}/`, shared `key` field).
 - Case studies are real clients, both in progress: King's Wok (Crown Heights restaurant) and Five Dental (555 5th Ave, Park Slope). Only claim what's done; ideas go under "What could come next".
-- `/demo/five-dental/`: clickable preview of the Five Dental site in progress, real public details only (hours, PPO plans, dentists). Keep the DemoBanner with the office phone, and the note that bookings there aren't sent.
+- `/demo/five-dental/` (not linked from the case study for now): clickable preview of the Five Dental site in progress, real public details only (hours, PPO plans, dentists). Keep the DemoBanner with the office phone, and the note that bookings there aren't sent.
 - Contact form posts to the Supabase `lead` edge function.
 
 ## Rules

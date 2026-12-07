@@ -23,15 +23,6 @@ const all = (await getCollection("case-studies", (c) => c.data.lang === lang)).s
 );
 const idx = all.findIndex((c) => c.data.key === d.key);
 const next = all[(idx + 1) % all.length];
-
-// Clickable preview of the site we're building, when there is one
-const demo = {
-  "five-dental": { path: "demo/five-dental/" },
-}[d.key];
-const dl = {
-  en: { title: "See the work in progress", sub: "A clickable preview of the new site, not a mockup. It's still being built, so bookings in it aren't sent.", cta: "Open the preview" },
-  es: { title: "Mira el avance", sub: "Una vista previa del sitio nuevo que puedes usar, no una maqueta. Todavía está en construcción, así que las reservas no se envían.", cta: "Abrir la vista previa" },
-}[lang];
 ---
 
 <Base lang={lang} path={path} altPath={altPath} title={`${d.clinic} | Noruzo`} description={d.summary}>
@@ -49,20 +40,6 @@ const dl = {
     <div class="cs__stage">
       <CaseVisual kind={d.kind} name={d.clinic} place={d.place} />
     </div>
-
-    {
-      demo && (
-        <section class="cs__demo">
-          <div class="cs__demotext">
-            <h2>{dl.title}</h2>
-            <p>{dl.sub}</p>
-            <a class="cs__btn t-label" href={url(`${demo.path}?lang=${lang}`)} target="_blank" rel="noopener" data-hover>
-              {dl.cta} ↗
-            </a>
-          </div>
-        </section>
-      )
-    }
 
     <div class="cs__layout section">
       <aside class="cs__aside">
@@ -155,31 +132,6 @@ const dl = {
     border-radius: 1.5rem;
     background: radial-gradient(120% 130% at 20% 0%, #ffd9c7, #f1e6df 55%, #e9e4e1);
     overflow: clip;
-  }
-
-  .cs__demo {
-    max-width: 1240px;
-    margin: clamp(3rem, 8vh, 5rem) auto 0;
-    padding: 0 var(--gutter);
-  }
-
-  .cs__demotext {
-    max-width: 36rem;
-    display: flex;
-    flex-direction: column;
-    gap: 1rem;
-  }
-
-  .cs__demotext h2 {
-    font-size: clamp(1.6rem, 3vw, 2.3rem);
-    font-weight: 600;
-    letter-spacing: -0.02em;
-    line-height: 1.15;
-  }
-
-  .cs__demotext p {
-    color: var(--c-ink-soft);
-    line-height: 1.6;
   }
 
   .cs__layout {
