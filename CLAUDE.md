@@ -9,7 +9,8 @@ Agency site for Noruzo: bilingual (Spanish-first) websites and patient systems f
 - HIPAA: reminders never include diagnoses or visit reasons; vendors must sign a BAA.
 
 ## Structure
-- Astro 6, static, deployed to GitHub Pages from `main` (`.github/workflows/deploy.yml`). `base` is `/Noruzosite` in `astro.config.mjs`; change it if a custom domain is added.
+- Astro 6, static. Main site: https://noruzostudio.com on Vercel (project `noruzosite` on the jzrandodev Vercel account, auto-deploys from `main`). A copy also deploys to GitHub Pages (`.github/workflows/deploy.yml`) with base `/Noruzosite`; `astro.config.mjs` switches base when `GITHUB_ACTIONS` is set. Canonical URLs always point at noruzostudio.com.
+- Vercel needs env vars `PUBLIC_SUPABASE_URL` and `PUBLIC_SUPABASE_ANON_KEY` for the contact form.
 - All marketing copy, EN and ES: `src/i18n/strings.ts`. Edit text there, not in components.
 - Pages: `/` (EN), `/es/` (ES), case studies at `/work/<key>/` and `/es/casos/<key>/` (markdown in `src/content/case-studies/{en,es}/`, shared `key` field).
 - Concept demos (fictional clinics, always keep the DemoBanner): `/demo/ceibo-dental/` (clinic site + booking) and `/demo/alameda/` (front desk + phone simulator; `?autoplay=1`, `?lang=en`, `?speed=2`).
@@ -22,6 +23,4 @@ Agency site for Noruzo: bilingual (Spanish-first) websites and patient systems f
 
 ## Open items
 - Confirm patient system price and whether hello@noruzo.ai is a real inbox.
-- Buy a domain, then update `site`/`base`.
-- Merge `noruzo-clinics` into `main` to go live.
 - Next business step: land one real clinic at a discount for a real case study.
